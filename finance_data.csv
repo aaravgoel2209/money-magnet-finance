@@ -1,0 +1,56 @@
+date,amount,category,description
+05-03-2011,120.5,Income,Freelance
+12-07-2012,89.99,Expense,Groceries
+25-11-2013,300.0,Income,Bonus
+02-01-2014,45.0,Expense,Transportation
+18-06-2015,150.0,,Salary
+09-09-2015,75.49,Expense,Restaurant
+31-10-2016,200.0,Income,Project payment
+12-12-2016,35.0,Expense,Books
+23-03-2017,500.0,,Salary
+07-04-2017,60.0,Expense,Electricity bill
+11-07-2018,400.0,Income,Side job
+14-08-2018,100.5,Expense,Shopping
+22-12-2018,250.0,Income,Freelance
+06-01-2019,49.99,Expense,Internet
+17-03-2019,320.0,Income,Commission
+01-05-2020,92.0,Expense,Gas
+19-07-2020,700.0,,Salary
+30-09-2020,55.5,Expense,Phone bill
+04-11-2020,80.0,Expense,Groceries
+21-12-2020,150.0,Income,Consulting
+05-02-2021,60.25,Expenses,Gift
+15-03-2021,350.0,Income,Bonus
+18-04-2021,70.0,Expenses,Clothing
+09-06-2021,800.0,,Salary
+29-07-2021,95.0,Expense,Maintenance
+03-09-2021,250.0,Income,Stock profit
+16-10-2021,85.99,Expense,Medicine
+24-11-2021,500.0,Income,Project work
+12-12-2021,40.0,Expense,Coffee
+08-01-2022,120.0,Income,Part-time job
+20-02-2022,99.0,Expense,Utilities
+07-04-2022,300.0,Income,Consulting
+18-05-2022,89.0,Expense,Streaming services
+30-06-2022,950.0,,Salary
+13-08-2022,45.0,Expense,Transportation
+22-09-2022,125.0,Income,Dividends
+14-10-2022,110.0,Expense,Groceries
+28-11-2022,400.0,Income,Freelance
+09-01-2023,70.0,Expense,Phone accessories
+16-03-2023,500.0,Income,Contract
+25-04-2023,95.99,Expense,Books
+30-06-2023,1200.0,,Salary
+05-08-2023,49.0,Expense,Snacks
+10-09-2023,350.0,Income,Bonus
+21-10-2023,79.0,Expense,Taxi
+06-12-2023,600.0,Income,Client project
+15-01-2024,65.0,Expense,Haircut
+28-02-2024,100.0,Expenses,Gift
+03-04-2024,82.0,Expense,Office supplies
+19-06-2024,450.0,Income,Remote work
+11-08-2024,90.0,Expense,Pet supplies
+06-09-2025,100.0,Income,Side gig
+06-09-2025,1500.0,Income,Salary
+09-05-2025,500.0,Expense,Food
+06-09-2025,1500.0,Income,Salary
